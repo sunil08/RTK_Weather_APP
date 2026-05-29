@@ -1,7 +1,7 @@
 import { createWeatherApi } from "./WeatherApi";
 import { configureStore } from "@reduxjs/toolkit";
 
-export const store = configureStore({
+export const Store = configureStore({
     reducer: {
         [createWeatherApi.reducerPath]: createWeatherApi.reducer
     },

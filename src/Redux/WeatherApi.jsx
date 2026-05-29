@@ -10,4 +10,4 @@ export const createWeatherApi = createApi({
     }) 
 })
 
-export const {} = createWeatherApi
+export const {useGetWeatherByCityQuery} = createWeatherApi
